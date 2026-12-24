@@ -58,6 +58,7 @@ class TextNormalization:
         nltk.download('punkt_tab')
         self.data = word_tokenize(self.data)
         self.data = sent_tokenize(self.data)
+        return self.data
 
     
 

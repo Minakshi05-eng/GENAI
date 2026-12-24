@@ -1,0 +1,11 @@
+What is Lammetization?
+
+Lemmatization is NLP technique that reduces the words to its 
+its root or base forms as per dictionary.
+
+It uses part of speeches.
+
+Reading -> Read
+Studies -> Study
+Removing -> Remove
+reduces -> reduce
